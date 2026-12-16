@@ -1,7 +1,6 @@
-
-import axios from "axios";
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/employees"
+  baseURL: import.meta.env.VITE_API_URL ||
+    "http://localhost:5000/api/employees"
 });
 export const getEmployees = async () => {
   const response = await API.get("/");
