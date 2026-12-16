@@ -1,0 +1,13 @@
+
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files (private credentials)
+.env
+client/.env
+server/.env
+
+# Frontend build files
+client/dist/
